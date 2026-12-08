@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/joseph/projects/Datheon_AppSec_Internship/lab/idor-api/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/joseph/projects/Datheon_AppSec_Internship/lab/idor-api
+collecting ... collected 6 items
+
+tests/test_authorization.py::test_unauthenticated_request_is_rejected PASSED [ 16%]
+tests/test_authorization.py::test_user_can_access_own_order PASSED       [ 33%]
+tests/test_authorization.py::test_user_cannot_access_another_users_order PASSED [ 50%]
+tests/test_authorization.py::test_user_id_parameter_cannot_expose_another_users_orders PASSED [ 66%]
+tests/test_authorization.py::test_user_cannot_access_another_users_order_in_reverse PASSED [ 83%]
+tests/test_authorization.py::test_user_can_access_own_order_in_reverse PASSED [100%]
+
+============================== 6 passed in 0.15s ===============================
